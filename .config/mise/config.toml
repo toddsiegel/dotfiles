@@ -6,6 +6,7 @@ xtradeb = { ppa = "xtradeb/apps" }
 
 [bootstrap.packages]
 "apt:chromium" = "latest"
+"apt:deskflow" = "latest"
 
 [tools]
 btop = { version = "latest", auto_update = true }
