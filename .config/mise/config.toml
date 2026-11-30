@@ -16,6 +16,7 @@ gum = { version = "latest", auto_update = true}
 herdr = { version = "latest", auto_update = true }
 lazydocker = { version = "latest", auto_update = true }
 lazygit = { version = "latest", auto_update = true }
+"npm:@mermaid-js/mermaid-cli" = { version = "latest", trust_policy_excludes = ["chromium-bidi@157.0.8090-0"] }
 neovim = { version = "latest", auto_update = true }
 node = 'lts'
 pipx = { version = "latest", auto_update = true }
@@ -25,6 +26,8 @@ ruby = { version = "latest", auto_update = true }
 rust = { version = "latest", auto_update = true }
 usage = { version = "latest", auto_update = true }
 uv = "latest"
+"github:psviderski/unregistry" = "0.4.3"
+sqlite = "latest"
 
 [tasks.serve]
 run = "ruby -run -e httpd $(pwd) -p 8000"
